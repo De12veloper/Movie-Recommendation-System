@@ -17,7 +17,7 @@ Along with recommendations, the project also includes a seat booking module, whe
 💺 Select available seats interactively
 📱 User-friendly interface
 ```bash
-git clone <https://github.com/De12veloper/Movie-Recommendation-System>
+git clone https://github.com/De12veloper/Movie-Recommendation-System
 cd Movie-Recommendation-System
 ```
 ```bash
